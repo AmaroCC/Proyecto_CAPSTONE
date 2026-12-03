@@ -1,6 +1,8 @@
 # Proyecto_CAPSTONE
-Inicio de la Fase 1 del proyecto, subir todos los documentos a la carpeta documentos capstone.
+DOCUMENTACION CAPSTONE 
+https://duoccl0-my.sharepoint.com/my?id=%2Fpersonal%2Fam%5Fcontreras%5Fduocuc%5Fcl%2FDocuments%2FCAPSTONE%2FCapstone%20Final&viewid=85b36110%2D5828%2D424c%2D8a84%2D19274f908b20
 Comandos necesarios para la manipulacion del codigo
+
 .\mvnw.cmd clean compile (para limpiar la cache y poder actualizar cambios) 
 .\mvnw.cmd spring-boot:run (para poder iniciar el proyecto y que corra el programa)
 http://localhost:8080 (para poder ver la pagina)
@@ -29,3 +31,4 @@ if ($mvnw) {
 } else {
     Write-Host "No se encontró mvnw.cmd en esta ruta ni en subcarpetas." -ForegroundColor Yellow
 }
+
